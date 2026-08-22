@@ -66,6 +66,32 @@ img,svg{max-width:100%}
 .project-content h3,.experience-card h3,.skill-card h3,.education-grid h3{overflow-wrap:anywhere}
 .project-content>span,.experience-card button>p,.experience-glowbox li,.about-copy p,.languages p{overflow-wrap:anywhere}
 
+/* FortiScope project showcase */
+.forti .project-visual{height:250px;padding:12px;background:radial-gradient(circle at 50% 20%,rgba(255,70,70,.18),transparent 42%),#111516}
+.project-image-link{display:block;width:100%;height:100%;overflow:hidden;border-radius:5px;cursor:zoom-in}
+.forti .project-image{width:100%;height:100%;margin:0;object-fit:cover;object-position:center;transition:transform .3s ease}
+.forti .project-image-link:hover .project-image{transform:scale(1.025)}
+.project-card{display:flex;flex-direction:column}
+.project-content{display:flex;flex:1;flex-direction:column}
+.project-resources{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;margin-top:auto;padding-top:21px}
+.project-content .project-resource{position:static;width:auto;height:auto;margin-top:0;padding:0 0 6px;border:0;border-bottom:1px solid #8c918e;border-radius:0;display:inline-flex;align-items:center;gap:6px;font:11px 'DM Mono';letter-spacing:.03em;color:#e7ff9d}
+.project-content .project-resource:hover{background:transparent;color:#fff;border-color:#fff}
+
+/* Compact certifications */
+.certificates{padding-top:40px;padding-bottom:40px}
+.certificate-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.certificate-card{display:flex;align-items:center;gap:20px;min-height:150px;padding:20px;background:#151718;border:1px solid transparent;transition:border-color .25s ease,transform .25s ease}
+.certificate-card:hover{border-color:#353938;transform:translateY(-2px)}
+.certificate-card>img{width:94px;height:94px;flex:0 0 94px;object-fit:contain}
+.certificate-info{min-width:0}
+.certificate-info>p{margin:0 0 5px;font:9px 'DM Mono';letter-spacing:.08em;text-transform:uppercase;color:#858987}
+.certificate-info h3{margin:0 0 7px;font-size:21px;font-weight:500;letter-spacing:-.035em}
+.certificate-info>span{display:block;margin-bottom:14px;font:10px 'DM Mono';color:#a7aaa8}
+.certificate-info>a{display:inline-flex;align-items:center;gap:5px;padding-bottom:4px;border-bottom:1px solid #8c918e;font:10px 'DM Mono';color:#e7ff9d}
+.certificate-info>a:hover{color:#fff;border-color:#fff}
+
+@media(max-width:900px){.certificate-grid{grid-template-columns:1fr}.certificate-card{min-height:130px}}
+
 @media (max-width:1100px){
   .site-header,.hero-shell{padding-left:clamp(24px,4vw,44px);padding-right:clamp(24px,4vw,44px)}
   .desktop-nav{gap:clamp(14px,2vw,24px)}
